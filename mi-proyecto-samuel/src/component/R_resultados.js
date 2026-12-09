@@ -28,7 +28,7 @@ function Resultados() {
      * El array vacío [] indica que solo se ejecuta una vez al montar el componente.
      */
     useEffect(() => {
-        fetch("http://localhost:5001/api/resultados", {
+        fetch("https://api-datium.onrender.com", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
