@@ -1,0 +1,21 @@
+{
+  "name": "api_datium",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node login.js",
+    "dev": "concurrently \"nodemon login.js\" \"nodemon pacientes.js\" \"nodemon resultados.js\""
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mysql2": "^3.24.2"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.5",
+    "nodemon": "^3.1.14"
+  }
+}
