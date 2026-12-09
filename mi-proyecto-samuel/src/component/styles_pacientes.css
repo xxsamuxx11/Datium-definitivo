@@ -1,0 +1,129 @@
+
+
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* Header */
+.pacientes-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #16C2D5;
+    padding: 15px 30px;
+    color: #fff;
+}
+
+.pacientes-header h1 {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.pacientes-header .iconos span {
+    margin-left: 15px;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+
+/* Formulario */
+.formulario-pacientes {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 30px;
+}
+
+.formulario-pacientes h2 {
+    color: #16C2D5;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+/* Inputs personales */
+.personal-input,
+.contanto-inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.personal-input div,
+.contanto-inputs div {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+input,
+select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+input:focus,
+select:focus {
+    border-color: #16C2D5;
+    outline: none;
+}
+
+/* Botón */
+.button {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.button button {
+    background-color: #16C2D5;
+    color: #fff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+}
+
+.button button:hover {
+    background-color: #13a9bb;
+}
+
+/* Enlaces */
+.enlaces {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.enlaces a {
+    display: block;
+    margin: 8px 0;
+    color: #16C2D5;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.enlaces a:hover {
+    text-decoration: underline;
+}
+
+/* Nota legal */
+.formulario-pacientes::after {
+    content: "La información registrada será utilizada únicamente con fines médicos y será tratada según la Ley de Protección de Datos.";
+    display: block;
+    margin-top: 20px;
+    font-size: 0.8rem;
+    color: #777;
+    text-align: center;
+}
