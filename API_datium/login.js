@@ -29,7 +29,7 @@ app.post("/api/login", (req, res) => {
     console.log("Datos recibidos:", req.body);
     const { user, password } = req.body;
 
-    const sql = "SELECT id_usuario, usuario, rol FROM usuarios WHERE usuario = ? AND contrasena = ?";
+    const sql = "SELECT id_usuario, usuario, rol FROM usuarios WHERE usuario = ? AND contraseña = ?";
 
     conexion.query(sql, [user, password], (error, resultados) => {
         if (error) {
