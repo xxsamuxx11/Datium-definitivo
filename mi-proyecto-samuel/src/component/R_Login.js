@@ -40,7 +40,7 @@ function Login() {
         }
 
         // Enviamos las credenciales al backend de Node.js
-        fetch("https:/api-datium.onrender.com", {
+        fetch("https://api-datium.onrender.com/api/login", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
