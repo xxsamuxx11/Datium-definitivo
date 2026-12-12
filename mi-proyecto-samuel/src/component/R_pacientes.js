@@ -33,7 +33,7 @@ if (!nombre ||  !apellidos ||!genero ||!documento ||!fechaNacimiento ||!pais ||!
     return;
 }
         // Enviamos los datos del paciente al backend de Node.js
-        fetch("https://api-datium.onrender.com", {
+        fetch("https://api-datium.onrender.com/api/pacientes", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"
